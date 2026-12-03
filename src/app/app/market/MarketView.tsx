@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { ArrowLeft, Clock, Lock } from "lucide-react";
 import { accruedFor, unlockAt, useDemo, useTick } from "@/components/app/store";
@@ -18,8 +18,8 @@ import type { Market, MarketStatus } from "@/lib/markets/types";
 import { DAY, formatDate, formatPct, formatRemaining, formatUsd } from "@/lib/format";
 import { cn } from "@/lib/cn";
 
-export default function MarketPage() {
-  const { id } = useParams<{ id: string }>();
+export function MarketView() {
+  const id = useSearchParams().get("id") ?? "";
   const { getMarket, markets, hydrated, dayOffset } = useDemo();
   const [loading, setLoading] = useState(true);
   useTick(30_000);

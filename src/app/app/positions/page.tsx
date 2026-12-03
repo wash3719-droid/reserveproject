@@ -98,7 +98,7 @@ export default function PositionsPage() {
                   const share = p.amount / Math.max(m.committed, p.amount);
                   return (
                     <li key={p.id} className="grid gap-5 p-5 lg:grid-cols-[1.3fr_1fr_1fr_1fr_auto] lg:items-center">
-                      <Link href={`/app/markets/${m.id}`} className="flex items-center gap-3">
+                      <Link href={`/app/market?id=${m.id}`} className="flex items-center gap-3">
                         <PairIcon base={m.base.symbol} quote={m.quote} hue={m.base.hue} size={26} />
                         <div>
                           <p className="text-[14.5px] font-medium">
@@ -187,7 +187,7 @@ export default function PositionsPage() {
               const status = marketStatus(m, dayOffset());
               return (
                 <li key={m.id}>
-                  <Link href={`/app/markets/${m.id}`} className="grid gap-4 p-5 transition-colors hover:bg-bg-2 sm:grid-cols-[1.3fr_1.5fr_1fr_auto] sm:items-center">
+                  <Link href={`/app/market?id=${m.id}`} className="grid gap-4 p-5 transition-colors hover:bg-bg-2 sm:grid-cols-[1.3fr_1.5fr_1fr_auto] sm:items-center">
                     <span className="flex items-center gap-3">
                       <PairIcon base={m.base.symbol} quote={m.quote} hue={m.base.hue} size={24} />
                       <span className="text-[14.5px] font-medium">

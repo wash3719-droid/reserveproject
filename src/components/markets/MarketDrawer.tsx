@@ -145,7 +145,7 @@ function DrawerBody({
       </div>
 
       <div className="flex gap-3 border-t border-line px-6 py-4">
-        <ButtonLink href={`/app/markets/${m.id}`} className="flex-1">
+        <ButtonLink href={`/app/market?id=${m.id}`} className="flex-1">
           Open in app <Arrow />
         </ButtonLink>
         <ButtonLink href="/docs/commitments" variant="secondary">

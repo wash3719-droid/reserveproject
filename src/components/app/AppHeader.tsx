@@ -10,7 +10,7 @@ import { formatInt } from "@/lib/format";
 import { cn } from "@/lib/cn";
 
 const tabs = [
-  { href: "/app", label: "Markets", match: (p: string) => p === "/app" || p.startsWith("/app/markets") },
+  { href: "/app", label: "Markets", match: (p: string) => p === "/app" || p.startsWith("/app/market") },
   { href: "/app/create", label: "Create Campaign", match: (p: string) => p.startsWith("/app/create") },
   { href: "/app/positions", label: "My Positions", match: (p: string) => p.startsWith("/app/positions") },
   { href: "/app/portfolio", label: "Portfolio", match: (p: string) => p.startsWith("/app/portfolio") },

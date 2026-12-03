@@ -75,7 +75,7 @@ export default function MarketsPage() {
               rows={q.rows}
               sort={q.sort}
               onSort={q.toggleSort}
-              onSelect={(m) => router.push(`/app/markets/${m.id}`)}
+              onSelect={(m) => router.push(`/app/market?id=${m.id}`)}
               loading={state === "loading"}
               onReset={() => {
                 q.setQuery("");

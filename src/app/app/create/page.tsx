@@ -301,7 +301,7 @@ export default function CreatePage() {
             >
               Create another
             </Button>
-            <ButtonLink href={createdId ? `/app/markets/${createdId}` : "/app"} className="flex-1">
+            <ButtonLink href={createdId ? `/app/market?id=${createdId}` : "/app"} className="flex-1">
               View campaign
             </ButtonLink>
           </>
