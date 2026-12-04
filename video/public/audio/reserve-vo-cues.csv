@@ -1,0 +1,17 @@
+line,text,in,out,seconds
+v01,"Every token needs liquidity.",00:00:00.600,00:00:02.500,1.90
+v02,"But accessing it has never been simple.",00:00:02.833,00:00:04.833,2.00
+v03,"Capital sits idle.",00:00:05.500,00:00:07.000,1.50
+v04,"Projects struggle to build deeper markets.",00:00:07.500,00:00:09.750,2.25
+v05,"Two sides of the same problem.",00:00:11.500,00:00:13.500,2.00
+v06,"Introducing Reserve.",00:00:16.300,00:00:17.667,1.37
+v07,"An open liquidity marketplace, built on Solana.",00:00:18.000,00:00:19.933,1.93
+v08,"Projects create campaigns.",00:00:22.500,00:00:24.000,1.50
+v09,"Capital providers commit liquidity.",00:00:27.500,00:00:29.333,1.83
+v10,"Incentives connect the two.",00:00:32.500,00:00:34.083,1.58
+v11,"Defined terms. Transparent commitments. On-chain infrastructure.",00:00:35.000,00:00:40.333,5.33
+v12,"One marketplace.",00:00:41.250,00:00:42.417,1.17
+v13,"Built for developers. Designed for capital.",00:00:42.917,00:00:45.250,2.33
+v14,"A new way to access liquidity.",00:00:45.467,00:00:46.867,1.40
+v15,"Reserve.",00:00:48.000,00:00:48.833,0.83
+v16,"Liquidity, on demand.",00:00:49.333,00:00:51.000,1.67

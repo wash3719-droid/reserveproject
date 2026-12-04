@@ -1,0 +1,33 @@
+{
+  "name": "reserve-launch-film",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reserve Protocol launch film (Remotion). Isolated workspace: nothing here is imported by the website or deployed.",
+  "scripts": {
+    "audio": "tsx scripts/generate-audio.ts",
+    "start": "npm run audio && remotion studio src/index.ts",
+    "stills": "tsx scripts/stills.ts",
+    "render:master": "npm run audio && remotion render src/index.ts ReserveLaunch out/reserve-launch-3840x2160.mp4 --scale=2 --crf=14",
+    "render:x": "ffmpeg -y -i out/reserve-launch-3840x2160.mp4 -vf scale=1920:1080:flags=lanczos -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -movflags +faststart -c:a copy out/reserve-launch-1920x1080.mp4",
+    "render:vertical": "npm run audio && remotion render src/index.ts ReserveLaunchVertical out/reserve-launch-1080x1920.mp4",
+    "render:preview": "npm run audio && remotion render src/index.ts ReserveLaunch out/preview-960x540.mp4 --scale=0.5 --crf=28",
+    "lint": "tsc --noEmit",
+    "vo-cues": "tsx scripts/vo-cues.ts"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.545",
+    "@fontsource-variable/geist": "^5.3.0",
+    "@fontsource-variable/geist-mono": "^5.3.0"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "^4.0.545",
+    "@remotion/renderer": "^4.0.545",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.3"
+  }
+}

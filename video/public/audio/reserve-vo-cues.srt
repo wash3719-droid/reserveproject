@@ -1,0 +1,63 @@
+1
+00:00:00,600 --> 00:00:02,500
+Every token needs liquidity.
+
+2
+00:00:02,833 --> 00:00:04,833
+But accessing it has never been simple.
+
+3
+00:00:05,500 --> 00:00:07,000
+Capital sits idle.
+
+4
+00:00:07,500 --> 00:00:09,750
+Projects struggle to build deeper markets.
+
+5
+00:00:11,500 --> 00:00:13,500
+Two sides of the same problem.
+
+6
+00:00:16,300 --> 00:00:17,667
+Introducing Reserve.
+
+7
+00:00:18,000 --> 00:00:19,933
+An open liquidity marketplace, built on Solana.
+
+8
+00:00:22,500 --> 00:00:24,000
+Projects create campaigns.
+
+9
+00:00:27,500 --> 00:00:29,333
+Capital providers commit liquidity.
+
+10
+00:00:32,500 --> 00:00:34,083
+Incentives connect the two.
+
+11
+00:00:35,000 --> 00:00:40,333
+Defined terms. Transparent commitments. On-chain infrastructure.
+
+12
+00:00:41,250 --> 00:00:42,417
+One marketplace.
+
+13
+00:00:42,917 --> 00:00:45,250
+Built for developers. Designed for capital.
+
+14
+00:00:45,467 --> 00:00:46,867
+A new way to access liquidity.
+
+15
+00:00:48,000 --> 00:00:48,833
+Reserve.
+
+16
+00:00:49,333 --> 00:00:51,000
+Liquidity, on demand.
