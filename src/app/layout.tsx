@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     description: siteConfig.description,
     url: "/",
   },
-  twitter: { card: "summary_large_image", title: siteConfig.title, description: siteConfig.description },
+  twitter: { card: "summary_large_image", site: "@reserveproject1", title: siteConfig.title, description: siteConfig.description },
   alternates: { canonical: "/" },
 };
 
