@@ -12,7 +12,7 @@ export const siteConfig = {
     "Reserve is an open liquidity marketplace connecting Solana projects with independent capital providers. Create markets, incentivize liquidity, and put capital to work.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   links: {
-    x: null as string | null,
+    x: "https://x.com/reserveproject1" as string | null,
     github: null as string | null,
   },
   token: {
