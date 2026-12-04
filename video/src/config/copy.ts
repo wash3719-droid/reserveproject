@@ -7,13 +7,11 @@ export const BRAND = {
   ticker: "$RESERVE",
   tagline: "Liquidity, on demand.",
   chain: "Built on Solana",
-  /**
-   * Official website URL for the end card. No official URL has been confirmed yet, so the end card
-   * leaves the slot out. Set this (e.g. "example.xyz") and re-render to show it.
-   */
-  url: null as string | null,
+  /** Official website and X account, shown on the end card. Set to null to leave a slot out. */
+  url: "reservesol.com" as string | null,
+  x: "@reserveproject1" as string | null,
   /** Required label: the app is not live, every interface shot uses demo data. */
   previewLabel: "Product preview",
   demoLabel: "Demo data",
-  disclaimer: "Product preview. Interface shown with demo data. Not live.",
+  disclaimer: "Product preview. App interface shown with demo data.",
 } as const;

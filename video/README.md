@@ -41,10 +41,10 @@ Renders use one browser tab (`remotion.config.ts`); more tabs made layers drop o
   `src/config/timing.ts`; `npm run vo-cues` exports it as SRT/CSV for the session. To add the read: save it as
   `public/audio/reserve-vo.wav` (48 kHz, starting at 00:00), set `voiceover: true` in `src/audio/mix.ts`
   (the score ducks under each line), and re-render. Re-time lines in `VO` if the read runs long.
-- **Website URL.** No official URL confirmed. Set `url` in `src/config/copy.ts` to show it on the end card.
 
 ## Claim rules
 
 The app isn't live. Every interface shot is labelled "Product preview · Demo data", the demo banner from the
-app stays visible, and the end card says the interface uses demo data. No real transactions, protocol
+app stays visible, and the end card says the app interface uses demo data. The end card shows the
+website and X account from `src/config/copy.ts` (`url`, `x`). No real transactions, protocol
 liquidity, user counts, revenue or returns appear anywhere.

@@ -22,7 +22,8 @@ export const Lockup: React.FC<{ f: number }> = ({ f }) => {
   const wordLeft = markX + K.mark * sc + K.gap * sc;
   const end = prog(f, 396, 24, EASE.inOut);
 
-  const meta = [BRAND.ticker, BRAND.chain, ...(BRAND.url ? [BRAND.url] : [])];
+  const meta = [BRAND.ticker, BRAND.chain];
+  const links = [BRAND.url, BRAND.x].filter((v): v is string => !!v);
 
   return (
     <Layer style={{ opacity: 1 - end }}>
@@ -45,6 +46,12 @@ export const Lockup: React.FC<{ f: number }> = ({ f }) => {
           </React.Fragment>
         ))}
       </div>
+
+      {links.length > 0 && (
+        <div style={{ position: "absolute", left: 0, right: 0, top: cy + (L.v ? 350 : 300), display: "flex", justifyContent: "center", gap: L.v ? 36 : 44, fontFamily: MONO, fontSize: L.v ? 28 : 24, letterSpacing: "-0.01em", color: INK.t1 }}>
+          {links.map((m, i) => <span key={m} style={{ opacity: prog(f, C.meta + 20 + i * 8, 24), transform: `translateY(${(1 - prog(f, C.meta + 20 + i * 8, 30, EASE.expoOut)) * 10}px)` }}>{m}</span>)}
+        </div>
+      )}
 
       <div style={{ position: "absolute", left: 0, right: 0, bottom: L.v ? L.safe.bottom - 60 : 64, display: "flex", justifyContent: "center", fontFamily: MONO, fontSize: L.v ? 18 : 16, letterSpacing: "0.06em", textTransform: "uppercase", color: INK.faint, opacity: prog(f, C.meta + 30, 30) }}>
         {BRAND.disclaimer}
