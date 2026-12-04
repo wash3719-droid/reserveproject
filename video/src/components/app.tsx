@@ -429,7 +429,7 @@ export const PositionsScreen: React.FC<{ w: number; narrow: boolean; clock: numb
         {[["Commitments", 1], ["My campaigns", 1]].map(([t, n], i) => (
           <div key={t as string} style={{ position: "relative", ...sans(s + 1, i ? INK.muted : INK.t1), display: "flex", gap: 8, alignItems: "baseline" }}>
             {t}<span style={mono(13, i ? INK.faint : INK.accent)}>{n}</span>
-            {i === 0 && <div style={{ position: "absolute", left: 0, right: 0, bottom: -21, height: 1.5, background: INK.t1 }} />}
+            {i === 0 && <div style={{ position: "absolute", left: 0, right: 0, bottom: -1, height: 1.5, background: INK.t1 }} />}
           </div>
         ))}
       </div>
@@ -439,7 +439,7 @@ export const PositionsScreen: React.FC<{ w: number; narrow: boolean; clock: numb
           <div><Pair base="KITE" quote="USDC" s={s + 3} /><div style={{ marginTop: 8 }}><StatusPill status="Active" s={s * 0.95} /></div></div>
         </div>
         {cols.map(([k, v, sub], i) => {
-          const x = narrow ? 28 + (i % 2) * ((cw - 56) / 2) : 440 + i * 300;
+          const x = narrow ? 28 + (i % 2) * ((cw - 56) / 2) : 400 + i * 260;
           const y = narrow ? 120 + Math.floor(i / 2) * 120 : 32;
           return (
             <div key={k} style={abs(x, y)}>
